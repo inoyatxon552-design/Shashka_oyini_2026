@@ -1,0 +1,1835 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:SimSun;
+	panose-1:2 1 6 0 3 1 1 1 1 1;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"\@SimSun";
+	panose-1:2 1 6 0 3 1 1 1 1 1;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-US style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><a name="_GoBack"></a>&lt;!DOCTYPE html&gt;</p>
+
+<p class=MsoNormal>&lt;html lang=&quot;uz&quot;&gt;</p>
+
+<p class=MsoNormal>&lt;head&gt;</p>
+
+<p class=MsoNormal>    &lt;meta charset=&quot;UTF-8&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;meta name=&quot;viewport&quot;
+content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</p>
+
+<p class=MsoNormal>    &lt;title&gt;SHASHKA O‘YINI&lt;/title&gt;</p>
+
+<p class=MsoNormal>    &lt;style&gt;</p>
+
+<p class=MsoNormal>        :root {</p>
+
+<p class=MsoNormal>            --bg-overlay: rgba(44, 62, 80, 0.85); </p>
+
+<p class=MsoNormal>            --primary-color: #34495e;</p>
+
+<p class=MsoNormal>            --accent-color: #8e44ad;</p>
+
+<p class=MsoNormal>            --success-color: #27ae60;</p>
+
+<p class=MsoNormal>            --hover-color: #2ecc71;</p>
+
+<p class=MsoNormal>            --text-color: #ecf0f1;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        body {</p>
+
+<p class=MsoNormal>            font-family: 'Segoe UI', Tahoma, Geneva,
+Verdana, sans-serif;</p>
+
+<p class=MsoNormal>            background-color: #2c3e50;</p>
+
+<p class=MsoNormal>            background-size: cover;</p>
+
+<p class=MsoNormal>            background-position: center;</p>
+
+<p class=MsoNormal>            background-attachment: fixed;</p>
+
+<p class=MsoNormal>            background-repeat: no-repeat;</p>
+
+<p class=MsoNormal>            color: var(--text-color);</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            flex-direction: column;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            margin: 0;</p>
+
+<p class=MsoNormal>            padding: 20px;</p>
+
+<p class=MsoNormal>            min-height: 100vh;</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        body::before {</p>
+
+<p class=MsoNormal>            content: &quot;&quot;;</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            top: 0; left: 0; right: 0; bottom: 0;</p>
+
+<p class=MsoNormal>            background-color: var(--bg-overlay);</p>
+
+<p class=MsoNormal>            z-index: -1;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Dasturchi tugmasi (Yuqorida o'ngda) */</p>
+
+<p class=MsoNormal>        .dev-btn-container {</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            max-width: 500px;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: flex-end;</p>
+
+<p class=MsoNormal>            margin-bottom: 10px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-trigger-btn {</p>
+
+<p class=MsoNormal>            background-color: #2980b9;</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            border: none;</p>
+
+<p class=MsoNormal>            padding: 8px 16px;</p>
+
+<p class=MsoNormal>            border-radius: 20px;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            font-size: 14px;</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>            box-shadow: 0 4px 6px rgba(0,0,0,0.2);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-trigger-btn:hover {</p>
+
+<p class=MsoNormal>            background-color: #3498db;</p>
+
+<p class=MsoNormal>            transform: translateY(-2px);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        h1 {</p>
+
+<p class=MsoNormal>            margin-top: 0;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);</p>
+
+<p class=MsoNormal>            font-size: 2.2rem;</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #setup-container, #game-container {</p>
+
+<p class=MsoNormal>            background-color: rgba(52, 73, 94, 0.95);</p>
+
+<p class=MsoNormal>            padding: 25px;</p>
+
+<p class=MsoNormal>            border-radius: 15px;</p>
+
+<p class=MsoNormal>            box-shadow: 0 10px 30px rgba(0,0,0,0.5);</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            margin-bottom: 25px;</p>
+
+<p class=MsoNormal>            width: 100%;</p>
+
+<p class=MsoNormal>            max-width: 500px;</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>            border: 1px solid rgba(255, 255, 255, 0.1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #setup-container input, #setup-container select,
+#setup-container button {</p>
+
+<p class=MsoNormal>            width: 90%;</p>
+
+<p class=MsoNormal>            padding: 12px;</p>
+
+<p class=MsoNormal>            margin: 8px 0;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            border: 1px solid #4f5d73;</p>
+
+<p class=MsoNormal>            font-size: 16px;</p>
+
+<p class=MsoNormal>            background-color: #1a252f;</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            box-sizing: border-box;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #setup-container input::placeholder {</p>
+
+<p class=MsoNormal>            color: #bdc3c7;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #setup-container button, .btn {</p>
+
+<p class=MsoNormal>            background-color: var(--success-color)
+!important;</p>
+
+<p class=MsoNormal>            color: white !important;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            transition: all 0.3s ease;</p>
+
+<p class=MsoNormal>            border: none !important;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #setup-container button:hover, .btn:hover {</p>
+
+<p class=MsoNormal>            background-color: var(--hover-color) !important;</p>
+
+<p class=MsoNormal>            transform: translateY(-2px);</p>
+
+<p class=MsoNormal>            box-shadow: 0 5px 15px rgba(46, 204, 113, 0.4);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #scoreboard {</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: space-around;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>            font-size: 18px;</p>
+
+<p class=MsoNormal>            background: #1a252f;</p>
+
+<p class=MsoNormal>            padding: 12px;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            border: 1px solid rgba(255,255,255,0.05);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .active-player {</p>
+
+<p class=MsoNormal>            color: #f1c40f;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            text-decoration: underline;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* O'yin taxtasi */</p>
+
+<p class=MsoNormal>        #board {</p>
+
+<p class=MsoNormal>            display: grid;</p>
+
+<p class=MsoNormal>            grid-template-columns: repeat(8, 55px);</p>
+
+<p class=MsoNormal>            grid-template-rows: repeat(8, 55px);</p>
+
+<p class=MsoNormal>            border: 6px solid var(--accent-color);</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            margin: 15px auto;</p>
+
+<p class=MsoNormal>            box-shadow: 0 8px 20px rgba(0,0,0,0.4);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        @media (max-width: 500px) {</p>
+
+<p class=MsoNormal>            #board {</p>
+
+<p class=MsoNormal>                grid-template-columns: repeat(8, 40px);</p>
+
+<p class=MsoNormal>                grid-template-rows: repeat(8, 40px);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            .cell {</p>
+
+<p class=MsoNormal>                width: 40px !important;</p>
+
+<p class=MsoNormal>                height: 40px !important;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            .piece {</p>
+
+<p class=MsoNormal>                width: 30px !important;</p>
+
+<p class=MsoNormal>                height: 30px !important;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            .damka::after {</p>
+
+<p class=MsoNormal>                font-size: 14px !important;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .cell {</p>
+
+<p class=MsoNormal>            width: 55px;</p>
+
+<p class=MsoNormal>            height: 55px;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .white-cell {</p>
+
+<p class=MsoNormal>            background-color: #f0d9b5;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .black-cell {</p>
+
+<p class=MsoNormal>            background-color: #b58863;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .piece {</p>
+
+<p class=MsoNormal>            width: 42px;</p>
+
+<p class=MsoNormal>            height: 42px;</p>
+
+<p class=MsoNormal>            border-radius: 50%;</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            box-shadow: inset 0 0 8px rgba(0,0,0,0.6), 0 3px
+5px rgba(0,0,0,0.4);</p>
+
+<p class=MsoNormal>            pointer-events: none;</p>
+
+<p class=MsoNormal>            transition: all 0.2s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .white-piece {</p>
+
+<p class=MsoNormal>            background-color: #f9f9f9;</p>
+
+<p class=MsoNormal>            border: 2px solid #ccc;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .black-piece {</p>
+
+<p class=MsoNormal>            background-color: #222;</p>
+
+<p class=MsoNormal>            border: 2px solid #111;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .damka::after {</p>
+
+<p class=MsoNormal>            content: &quot;&#128081;&quot;;</p>
+
+<p class=MsoNormal>            font-size: 18px;</p>
+
+<p class=MsoNormal>            color: #f1c40f;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .selected-cell {</p>
+
+<p class=MsoNormal>            background-color: #f1c40f !important;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .highlight-move {</p>
+
+<p class=MsoNormal>            width: 18px;</p>
+
+<p class=MsoNormal>            height: 18px;</p>
+
+<p class=MsoNormal>            background-color: rgba(46, 204, 113, 0.85);</p>
+
+<p class=MsoNormal>            border-radius: 50%;</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            z-index: 10;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .highlight-capture {</p>
+
+<p class=MsoNormal>            width: 18px;</p>
+
+<p class=MsoNormal>            height: 18px;</p>
+
+<p class=MsoNormal>            background-color: rgba(231, 76, 60, 0.9);</p>
+
+<p class=MsoNormal>            border-radius: 50%;</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            z-index: 10;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        #status {</p>
+
+<p class=MsoNormal>            margin-top: 15px;</p>
+
+<p class=MsoNormal>            font-size: 18px;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            color: #f1c40f;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .hidden {</p>
+
+<p class=MsoNormal>            display: none !important;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        /* Dasturchi Modal Oynasi (Pop-up) */</p>
+
+<p class=MsoNormal>        .modal-overlay {</p>
+
+<p class=MsoNormal>            position: fixed;</p>
+
+<p class=MsoNormal>            top: 0; left: 0; width: 100%; height: 100%;</p>
+
+<p class=MsoNormal>            background-color: rgba(0, 0, 0, 0.7);</p>
+
+<p class=MsoNormal>            display: flex;</p>
+
+<p class=MsoNormal>            justify-content: center;</p>
+
+<p class=MsoNormal>            align-items: center;</p>
+
+<p class=MsoNormal>            z-index: 1000;</p>
+
+<p class=MsoNormal>            opacity: 0;</p>
+
+<p class=MsoNormal>            pointer-events: none;</p>
+
+<p class=MsoNormal>            transition: opacity 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .modal-overlay.active {</p>
+
+<p class=MsoNormal>            opacity: 1;</p>
+
+<p class=MsoNormal>            pointer-events: auto;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .developer-modal {</p>
+
+<p class=MsoNormal>            background-color: #1a252f;</p>
+
+<p class=MsoNormal>            border: 3px solid var(--accent-color);</p>
+
+<p class=MsoNormal>            padding: 30px;</p>
+
+<p class=MsoNormal>            border-radius: 15px;</p>
+
+<p class=MsoNormal>            text-align: center;</p>
+
+<p class=MsoNormal>            width: 90%;</p>
+
+<p class=MsoNormal>            max-width: 400px;</p>
+
+<p class=MsoNormal>            box-shadow: 0 10px 35px rgba(0,0,0,0.6);</p>
+
+<p class=MsoNormal>            transform: scale(0.8);</p>
+
+<p class=MsoNormal>            transition: transform 0.3s ease;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .modal-overlay.active .developer-modal {</p>
+
+<p class=MsoNormal>            transform: scale(1);</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .developer-modal h3 {</p>
+
+<p class=MsoNormal>            margin: 0 0 15px 0;</p>
+
+<p class=MsoNormal>            color: #f1c40f;</p>
+
+<p class=MsoNormal>            font-size: 1.4rem;</p>
+
+<p class=MsoNormal>            text-transform: uppercase;</p>
+
+<p class=MsoNormal>            letter-spacing: 1px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-name {</p>
+
+<p class=MsoNormal>            font-size: 1.25rem;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            color: #fff;</p>
+
+<p class=MsoNormal>            margin-bottom: 15px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-motto {</p>
+
+<p class=MsoNormal>            font-style: italic;</p>
+
+<p class=MsoNormal>            color: #bdc3c7;</p>
+
+<p class=MsoNormal>            font-size: 1rem;</p>
+
+<p class=MsoNormal>            position: relative;</p>
+
+<p class=MsoNormal>            display: inline-block;</p>
+
+<p class=MsoNormal>            padding: 0 15px;</p>
+
+<p class=MsoNormal>            margin-bottom: 25px;</p>
+
+<p class=MsoNormal>            line-height: 1.4;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-motto::before, .dev-motto::after {</p>
+
+<p class=MsoNormal>            content: '&quot;';</p>
+
+<p class=MsoNormal>            font-size: 1.8rem;</p>
+
+<p class=MsoNormal>            color: var(--accent-color);</p>
+
+<p class=MsoNormal>            position: absolute;</p>
+
+<p class=MsoNormal>            top: -10px;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .dev-motto::before { left: -5px; }</p>
+
+<p class=MsoNormal>        .dev-motto::after { right: -5px; }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .close-modal-btn {</p>
+
+<p class=MsoNormal>            background-color: #e74c3c;</p>
+
+<p class=MsoNormal>            color: white;</p>
+
+<p class=MsoNormal>            border: none;</p>
+
+<p class=MsoNormal>            padding: 10px 25px;</p>
+
+<p class=MsoNormal>            border-radius: 8px;</p>
+
+<p class=MsoNormal>            cursor: pointer;</p>
+
+<p class=MsoNormal>            font-weight: bold;</p>
+
+<p class=MsoNormal>            font-size: 16px;</p>
+
+<p class=MsoNormal>            transition: background 0.2s;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        .close-modal-btn:hover {</p>
+
+<p class=MsoNormal>            background-color: #c0392b;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/style&gt;</p>
+
+<p class=MsoNormal>&lt;/head&gt;</p>
+
+<p class=MsoNormal>&lt;body&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;dev-btn-container&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;button class=&quot;dev-trigger-btn&quot;
+onclick=&quot;openDevModal()&quot;&gt;&#128104;‍&#128187;
+Dasturchi&lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;h1&gt;Rus Shashkasi (3 Partiya)&lt;/h1&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div id=&quot;setup-container&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;h3&gt;O'yinni sozlash&lt;/h3&gt;</p>
+
+<p class=MsoNormal>        &lt;label&gt;O'yin rejimi:&lt;/label&gt;</p>
+
+<p class=MsoNormal>        &lt;select id=&quot;game-mode&quot; onchange=&quot;toggleOpponentInput()&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;option value=&quot;pvp&quot;&gt;Ikki kishi
+(PvP)&lt;/option&gt;</p>
+
+<p class=MsoNormal>            &lt;option value=&quot;pve&quot;&gt;Kompyuterga
+qarshi (PvE)&lt;/option&gt;</p>
+
+<p class=MsoNormal>        &lt;/select&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;input type=&quot;text&quot;
+id=&quot;player1-name&quot; placeholder=&quot;1-O'yinchi (Oqlar)&quot; value=&quot;Ali&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;input type=&quot;text&quot;
+id=&quot;player2-name&quot; placeholder=&quot;2-O'yinchi (Qoralar)&quot;
+value=&quot;Vali&quot;&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;button onclick=&quot;startGame()&quot;
+style=&quot;margin-top: 15px;&quot;&gt;O'yinni boshlash&lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div id=&quot;game-container&quot; class=&quot;hidden&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;scoreboard&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;div&gt;Partiya: &lt;span
+id=&quot;current-partiya&quot;&gt;1&lt;/span&gt;/3&lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;div
+id=&quot;p1-score-display&quot;&gt;&lt;span
+id=&quot;p1-name-lbl&quot;&gt;Ali&lt;/span&gt; (Oq): &lt;span
+id=&quot;p1-wins&quot;&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;div id=&quot;p2-score-display&quot;&gt;&lt;span
+id=&quot;p2-name-lbl&quot;&gt;Vali&lt;/span&gt; (Qora): &lt;span
+id=&quot;p2-wins&quot;&gt;0&lt;/span&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>        </p>
+
+<p class=MsoNormal>        &lt;div id=&quot;turn-indicator&quot;
+style=&quot;margin-bottom: 10px; font-size: 18px;&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;board&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        &lt;div id=&quot;status&quot;&gt;&lt;/div&gt;</p>
+
+<p class=MsoNormal>        &lt;button id=&quot;next-round-btn&quot;
+class=&quot;btn hidden&quot; style=&quot;margin-top:15px; padding: 10px
+20px;&quot; onclick=&quot;startNextPartiya()&quot;&gt;Keyingi
+Partiya&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;button id=&quot;restart-btn&quot;
+class=&quot;btn hidden&quot; style=&quot;margin-top:15px; padding: 10px
+20px;&quot; onclick=&quot;resetWholeGame()&quot;&gt;Yangi o'yin
+boshlash&lt;/button&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;div class=&quot;modal-overlay&quot;
+id=&quot;dev-modal&quot;&gt;</p>
+
+<p class=MsoNormal>        &lt;div class=&quot;developer-modal&quot;&gt;</p>
+
+<p class=MsoNormal>            &lt;h3&gt;Dasturchi sahifasi&lt;/h3&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;dev-name&quot;&gt;Xurshidbek
+Raxmonov Xayrullo o'g'li&lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;div class=&quot;dev-motto&quot;&gt;Tog'ni
+zabt etmoqchi bo‘lsang, osmonni marra deb bil&lt;/div&gt;</p>
+
+<p class=MsoNormal>            &lt;button class=&quot;close-modal-btn&quot;
+onclick=&quot;closeDevModal()&quot;&gt;Yopish&lt;/button&gt;</p>
+
+<p class=MsoNormal>        &lt;/div&gt;</p>
+
+<p class=MsoNormal>    &lt;/div&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>    &lt;script&gt;</p>
+
+<p class=MsoNormal>        let boardState = [];</p>
+
+<p class=MsoNormal>        let currentPlayer = 1; // 1 = Oqlar, 2 = Qoralar</p>
+
+<p class=MsoNormal>        let selectedPiece = null;</p>
+
+<p class=MsoNormal>        let availableMoves = [];</p>
+
+<p class=MsoNormal>        let p1Name = &quot;Ali&quot;;</p>
+
+<p class=MsoNormal>        let p2Name = &quot;Vali&quot;;</p>
+
+<p class=MsoNormal>        let isPvE = false;</p>
+
+<p class=MsoNormal>        let p1Wins = 0;</p>
+
+<p class=MsoNormal>        let p2Wins = 0;</p>
+
+<p class=MsoNormal>        let currentPartiya = 1;</p>
+
+<p class=MsoNormal>        let mustCapture = false;</p>
+
+<p class=MsoNormal>        let activeCaptures = []; </p>
+
+<p class=MsoNormal>        let isGameOver = false;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        const boardElement =
+document.getElementById('board');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        // Modal oyna funksiyalari</p>
+
+<p class=MsoNormal>        function openDevModal() {</p>
+
+<p class=MsoNormal>           
+document.getElementById('dev-modal').classList.add('active');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function closeDevModal() {</p>
+
+<p class=MsoNormal>           
+document.getElementById('dev-modal').classList.remove('active');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function toggleOpponentInput() {</p>
+
+<p class=MsoNormal>            const mode =
+document.getElementById('game-mode').value;</p>
+
+<p class=MsoNormal>            const p2Input =
+document.getElementById('player2-name');</p>
+
+<p class=MsoNormal>            if (mode === 'pve') {</p>
+
+<p class=MsoNormal>                p2Input.value = &quot;Kompyuter&quot;;</p>
+
+<p class=MsoNormal>                p2Input.disabled = true;</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                p2Input.value = &quot;Vali&quot;;</p>
+
+<p class=MsoNormal>                p2Input.disabled = false;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function startGame() {</p>
+
+<p class=MsoNormal>            p1Name =
+document.getElementById('player1-name').value || &quot;Oqlar&quot;;</p>
+
+<p class=MsoNormal>            p2Name =
+document.getElementById('player2-name').value ||
+(document.getElementById('game-mode').value === 'pve' ? &quot;Kompyuter&quot; :
+&quot;Qoralar&quot;);</p>
+
+<p class=MsoNormal>            isPvE =
+document.getElementById('game-mode').value === 'pve';</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            document.getElementById('p1-name-lbl').innerText
+= p1Name;</p>
+
+<p class=MsoNormal>            document.getElementById('p2-name-lbl').innerText
+= p2Name;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            p1Wins = 0;</p>
+
+<p class=MsoNormal>            p2Wins = 0;</p>
+
+<p class=MsoNormal>            currentPartiya = 1;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            document.getElementById('p1-wins').innerText =
+p1Wins;</p>
+
+<p class=MsoNormal>            document.getElementById('p2-wins').innerText =
+p2Wins;</p>
+
+<p class=MsoNormal>           
+document.getElementById('current-partiya').innerText = currentPartiya;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>           
+document.getElementById('setup-container').classList.add('hidden');</p>
+
+<p class=MsoNormal>            document.getElementById('game-container').classList.remove('hidden');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            initPartiya();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function initPartiya() {</p>
+
+<p class=MsoNormal>            isGameOver = false;</p>
+
+<p class=MsoNormal>            currentPlayer = 1; </p>
+
+<p class=MsoNormal>           
+document.getElementById('next-round-btn').classList.add('hidden');</p>
+
+<p class=MsoNormal>            document.getElementById('status').innerText =
+&quot;&quot;;</p>
+
+<p class=MsoNormal>            createBoard();</p>
+
+<p class=MsoNormal>            updateTurnIndicator();</p>
+
+<p class=MsoNormal>            scanForCaptures();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function createBoard() {</p>
+
+<p class=MsoNormal>            boardState = Array(8).fill(null).map(() =&gt;
+Array(8).fill(0));</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            for (let r = 0; r &lt; 3; r++) {</p>
+
+<p class=MsoNormal>                for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                    if ((r + c) % 2 === 1) boardState[r][c]
+= 2; </p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            for (let r = 5; r &lt; 8; r++) {</p>
+
+<p class=MsoNormal>                for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                    if ((r + c) % 2 === 1) boardState[r][c]
+= 1;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            renderBoard();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function renderBoard() {</p>
+
+<p class=MsoNormal>            boardElement.innerHTML = '';</p>
+
+<p class=MsoNormal>            for (let r = 0; r &lt; 8; r++) {</p>
+
+<p class=MsoNormal>                for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                    const cell =
+document.createElement('div');</p>
+
+<p class=MsoNormal>                    cell.className = `cell ${(r + c) % 2 ===
+1 ? 'black-cell' : 'white-cell'}`;</p>
+
+<p class=MsoNormal>                    cell.dataset.row = r;</p>
+
+<p class=MsoNormal>                    cell.dataset.col = c;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                    const val = boardState[r][c];</p>
+
+<p class=MsoNormal>                    if (val !== 0) {</p>
+
+<p class=MsoNormal>                        const piece =
+document.createElement('div');</p>
+
+<p class=MsoNormal>                        piece.className = `piece
+${Math.abs(val) === 1 ? 'white-piece' : 'black-piece'}`;</p>
+
+<p class=MsoNormal>                        if (val &lt; 0)
+piece.classList.add('damka');</p>
+
+<p class=MsoNormal>                        cell.appendChild(piece);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                    cell.addEventListener('click', () =&gt;
+handleCellClick(r, c));</p>
+
+<p class=MsoNormal>                    boardElement.appendChild(cell);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function updateTurnIndicator() {</p>
+
+<p class=MsoNormal>            const indicator =
+document.getElementById('turn-indicator');</p>
+
+<p class=MsoNormal>            if (currentPlayer === 1) {</p>
+
+<p class=MsoNormal>                indicator.innerHTML = `Navbat: &lt;span
+class=&quot;active-player&quot;&gt;${p1Name} (Oqlar)&lt;/span&gt;`;</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                indicator.innerHTML = `Navbat: &lt;span
+class=&quot;active-player&quot;&gt;${p2Name} (Qoralar)&lt;/span&gt;`;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function scanForCaptures() {</p>
+
+<p class=MsoNormal>            activeCaptures = [];</p>
+
+<p class=MsoNormal>            mustCapture = false;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            for (let r = 0; r &lt; 8; r++) {</p>
+
+<p class=MsoNormal>                for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                    if
+(isCurrentPlayerPiece(boardState[r][c])) {</p>
+
+<p class=MsoNormal>                        const captures = getPieceCaptures(r,
+c);</p>
+
+<p class=MsoNormal>                        if (captures.length &gt; 0) {</p>
+
+<p class=MsoNormal>                            activeCaptures.push({ r, c,
+moves: captures });</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (activeCaptures.length &gt; 0) {</p>
+
+<p class=MsoNormal>                mustCapture = true;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function isCurrentPlayerPiece(val) {</p>
+
+<p class=MsoNormal>            if (currentPlayer === 1 &amp;&amp; (val === 1 ||
+val === -1)) return true;</p>
+
+<p class=MsoNormal>            if (currentPlayer === 2 &amp;&amp; (val === 2 ||
+val === -2)) return true;</p>
+
+<p class=MsoNormal>            return false;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function handleCellClick(r, c) {</p>
+
+<p class=MsoNormal>            if (isGameOver) return;</p>
+
+<p class=MsoNormal>            if (isPvE &amp;&amp; currentPlayer === 2)
+return;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            const clickedVal = boardState[r][c];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (isCurrentPlayerPiece(clickedVal)) {</p>
+
+<p class=MsoNormal>                if (mustCapture) {</p>
+
+<p class=MsoNormal>                    const canThisCapture =
+activeCaptures.find(item =&gt; item.r === r &amp;&amp; item.c === c);</p>
+
+<p class=MsoNormal>                    if (!canThisCapture) {</p>
+
+<p class=MsoNormal>                        alert(&quot;Majburiy urish bor!
+Faqat urishi kerak bo'lgan toshingizni tanlashingiz mumkin.&quot;);</p>
+
+<p class=MsoNormal>                        return;</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                document.querySelectorAll('.cell').forEach(cell
+=&gt; cell.classList.remove('selected-cell'));</p>
+
+<p class=MsoNormal>                removeHighlights();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                const cellIndex = r * 8 + c;</p>
+
+<p class=MsoNormal>               
+boardElement.children[cellIndex].classList.add('selected-cell');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                selectedPiece = { r, c };</p>
+
+<p class=MsoNormal>                </p>
+
+<p class=MsoNormal>                if (mustCapture) {</p>
+
+<p class=MsoNormal>                    availableMoves = getPieceCaptures(r, c);</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    availableMoves = getPieceNormalMoves(r,
+c);</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                showHighlights();</p>
+
+<p class=MsoNormal>                return;</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (selectedPiece) {</p>
+
+<p class=MsoNormal>                const move = availableMoves.find(m =&gt;
+m.targetR === r &amp;&amp; m.targetC === c);</p>
+
+<p class=MsoNormal>                if (move) {</p>
+
+<p class=MsoNormal>                    executeMove(selectedPiece.r,
+selectedPiece.c, r, c, move);</p>
+
+<p class=MsoNormal>                } else {</p>
+
+<p class=MsoNormal>                    selectedPiece = null;</p>
+
+<p class=MsoNormal>                   
+document.querySelectorAll('.cell').forEach(cell =&gt;
+cell.classList.remove('selected-cell'));</p>
+
+<p class=MsoNormal>                    removeHighlights();</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function showHighlights() {</p>
+
+<p class=MsoNormal>            availableMoves.forEach(m =&gt; {</p>
+
+<p class=MsoNormal>                const cellIndex = m.targetR * 8 + m.targetC;</p>
+
+<p class=MsoNormal>                const marker = document.createElement('div');</p>
+
+<p class=MsoNormal>                marker.className = m.isCapture ?
+'highlight-capture' : 'highlight-move';</p>
+
+<p class=MsoNormal>               
+boardElement.children[cellIndex].appendChild(marker);</p>
+
+<p class=MsoNormal>            });</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function removeHighlights() {</p>
+
+<p class=MsoNormal>            document.querySelectorAll('.highlight-move,
+.highlight-capture').forEach(m =&gt; m.remove());</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function getPieceNormalMoves(r, c) {</p>
+
+<p class=MsoNormal>            const moves = [];</p>
+
+<p class=MsoNormal>            const val = boardState[r][c];</p>
+
+<p class=MsoNormal>            const isDamka = val &lt; 0;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (!isDamka) {</p>
+
+<p class=MsoNormal>                const dir = (val === 1) ? -1 : 1; </p>
+
+<p class=MsoNormal>                const targets = [</p>
+
+<p class=MsoNormal>                    { r: r + dir, c: c - 1 },</p>
+
+<p class=MsoNormal>                    { r: r + dir, c: c + 1 }</p>
+
+<p class=MsoNormal>                ];</p>
+
+<p class=MsoNormal>                targets.forEach(t =&gt; {</p>
+
+<p class=MsoNormal>                    if (t.r &gt;= 0 &amp;&amp; t.r &lt; 8
+&amp;&amp; t.c &gt;= 0 &amp;&amp; t.c &lt; 8) {</p>
+
+<p class=MsoNormal>                        if (boardState[t.r][t.c] === 0) {</p>
+
+<p class=MsoNormal>                            moves.push({ targetR: t.r,
+targetC: t.c, isCapture: false });</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                const directions = [[1,1], [1,-1], [-1,1],
+[-1,-1]];</p>
+
+<p class=MsoNormal>                directions.forEach(d =&gt; {</p>
+
+<p class=MsoNormal>                    let step = 1;</p>
+
+<p class=MsoNormal>                    while (true) {</p>
+
+<p class=MsoNormal>                        let targetR = r + d[0] * step;</p>
+
+<p class=MsoNormal>                        let targetC = c + d[1] * step;</p>
+
+<p class=MsoNormal>                        if (targetR &lt; 0 || targetR &gt;=
+8 || targetC &lt; 0 || targetC &gt;= 8) break;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                        if (boardState[targetR][targetC] ===
+0) {</p>
+
+<p class=MsoNormal>                            moves.push({ targetR, targetC,
+isCapture: false });</p>
+
+<p class=MsoNormal>                        } else {</p>
+
+<p class=MsoNormal>                            break; </p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                        step++;</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            return moves;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function getPieceCaptures(r, c) {</p>
+
+<p class=MsoNormal>            const captures = [];</p>
+
+<p class=MsoNormal>            const val = boardState[r][c];</p>
+
+<p class=MsoNormal>            const isDamka = val &lt; 0;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (!isDamka) {</p>
+
+<p class=MsoNormal>                const directions = [[1,1], [1,-1], [-1,1],
+[-1,-1]];</p>
+
+<p class=MsoNormal>                directions.forEach(d =&gt; {</p>
+
+<p class=MsoNormal>                    let midR = r + d[0];</p>
+
+<p class=MsoNormal>                    let midC = c + d[1];</p>
+
+<p class=MsoNormal>                    let endR = r + d[0] * 2;</p>
+
+<p class=MsoNormal>                    let endC = c + d[1] * 2;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                    if (endR &gt;= 0 &amp;&amp; endR &lt; 8
+&amp;&amp; endC &gt;= 0 &amp;&amp; endC &lt; 8) {</p>
+
+<p class=MsoNormal>                        let midVal = boardState[midR][midC];</p>
+
+<p class=MsoNormal>                        let endVal = boardState[endR][endC];</p>
+
+<p class=MsoNormal>                        if (midVal !== 0 &amp;&amp;
+!isCurrentPlayerPiece(midVal) &amp;&amp; endVal === 0) {</p>
+
+<p class=MsoNormal>                            captures.push({ targetR: endR,
+targetC: endC, capturedR: midR, capturedC: midC, isCapture: true });</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                const directions = [[1,1], [1,-1], [-1,1],
+[-1,-1]];</p>
+
+<p class=MsoNormal>                directions.forEach(d =&gt; {</p>
+
+<p class=MsoNormal>                    let step = 1;</p>
+
+<p class=MsoNormal>                    let enemyFound = null;</p>
+
+<p class=MsoNormal>                    while (true) {</p>
+
+<p class=MsoNormal>                        let currR = r + d[0] * step;</p>
+
+<p class=MsoNormal>                        let currC = c + d[1] * step;</p>
+
+<p class=MsoNormal>                        if (currR &lt; 0 || currR &gt;= 8 ||
+currC &lt; 0 || currC &gt;= 8) break;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                        let valAt =
+boardState[currR][currC];</p>
+
+<p class=MsoNormal>                        if (valAt !== 0) {</p>
+
+<p class=MsoNormal>                            if (isCurrentPlayerPiece(valAt))
+{</p>
+
+<p class=MsoNormal>                                break; </p>
+
+<p class=MsoNormal>                            } else {</p>
+
+<p class=MsoNormal>                                if (enemyFound) {</p>
+
+<p class=MsoNormal>                                    break; </p>
+
+<p class=MsoNormal>                                } else {</p>
+
+<p class=MsoNormal>                                    enemyFound = { r: currR,
+c: currC };</p>
+
+<p class=MsoNormal>                                }</p>
+
+<p class=MsoNormal>                            }</p>
+
+<p class=MsoNormal>                        } else {</p>
+
+<p class=MsoNormal>                            if (enemyFound) {</p>
+
+<p class=MsoNormal>                                captures.push({ targetR:
+currR, targetC: currC, capturedR: enemyFound.r, capturedC: enemyFound.c,
+isCapture: true });</p>
+
+<p class=MsoNormal>                            }</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                        step++;</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>            return captures;</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function executeMove(fromR, fromC, toR, toC, move) {</p>
+
+<p class=MsoNormal>            let val = boardState[fromR][fromC];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (val === 1 &amp;&amp; toR === 0) val = -1; </p>
+
+<p class=MsoNormal>            if (val === 2 &amp;&amp; toR === 7) val = -2; </p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            boardState[toR][toC] = val;</p>
+
+<p class=MsoNormal>            boardState[fromR][fromC] = 0;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (move.isCapture) {</p>
+
+<p class=MsoNormal>                boardState[move.capturedR][move.capturedC] =
+0; </p>
+
+<p class=MsoNormal>                renderBoard();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                const nextCaptures = getPieceCaptures(toR,
+toC);</p>
+
+<p class=MsoNormal>                if (nextCaptures.length &gt; 0) {</p>
+
+<p class=MsoNormal>                   
+document.querySelectorAll('.cell').forEach(cell =&gt;
+cell.classList.remove('selected-cell'));</p>
+
+<p class=MsoNormal>                    const cellIndex = toR * 8 + toC;</p>
+
+<p class=MsoNormal>                    boardElement.children[cellIndex].classList.add('selected-cell');</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                    selectedPiece = { r: toR, c: toC };</p>
+
+<p class=MsoNormal>                    availableMoves = nextCaptures;</p>
+
+<p class=MsoNormal>                    mustCapture = true;</p>
+
+<p class=MsoNormal>                    showHighlights();</p>
+
+<p class=MsoNormal>                    </p>
+
+<p class=MsoNormal>                    if (isPvE &amp;&amp; currentPlayer ===
+2) {</p>
+
+<p class=MsoNormal>                        setTimeout(() =&gt; {</p>
+
+<p class=MsoNormal>                            const compMove =
+nextCaptures[0]; </p>
+
+<p class=MsoNormal>                            executeMove(toR, toC,
+compMove.targetR, compMove.targetC, compMove);</p>
+
+<p class=MsoNormal>                        }, 600);</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                    return;</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            selectedPiece = null;</p>
+
+<p class=MsoNormal>            availableMoves = [];</p>
+
+<p class=MsoNormal>            document.querySelectorAll('.cell').forEach(cell
+=&gt; cell.classList.remove('selected-cell'));</p>
+
+<p class=MsoNormal>            removeHighlights();</p>
+
+<p class=MsoNormal>            renderBoard();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            currentPlayer = currentPlayer === 1 ? 2 : 1;</p>
+
+<p class=MsoNormal>            updateTurnIndicator();</p>
+
+<p class=MsoNormal>            scanForCaptures();</p>
+
+<p class=MsoNormal>            checkGameOver();</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (!isGameOver &amp;&amp; isPvE &amp;&amp;
+currentPlayer === 2) {</p>
+
+<p class=MsoNormal>                setTimeout(makeComputerMove, 600);</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function makeComputerMove() {</p>
+
+<p class=MsoNormal>            let possibleMoves = [];</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (mustCapture) {</p>
+
+<p class=MsoNormal>                activeCaptures.forEach(item =&gt; {</p>
+
+<p class=MsoNormal>                    item.moves.forEach(m =&gt; {</p>
+
+<p class=MsoNormal>                        possibleMoves.push({ fromR: item.r,
+fromC: item.c, move: m });</p>
+
+<p class=MsoNormal>                    });</p>
+
+<p class=MsoNormal>                });</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                for (let r = 0; r &lt; 8; r++) {</p>
+
+<p class=MsoNormal>                    for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                        if
+(isCurrentPlayerPiece(boardState[r][c])) {</p>
+
+<p class=MsoNormal>                            const normal =
+getPieceNormalMoves(r, c);</p>
+
+<p class=MsoNormal>                            normal.forEach(m =&gt; {</p>
+
+<p class=MsoNormal>                                possibleMoves.push({ fromR:
+r, fromC: c, move: m });</p>
+
+<p class=MsoNormal>                            });</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (possibleMoves.length &gt; 0) {</p>
+
+<p class=MsoNormal>                const choice =
+possibleMoves[Math.floor(Math.random() * possibleMoves.length)];</p>
+
+<p class=MsoNormal>                executeMove(choice.fromR, choice.fromC,
+choice.move.targetR, choice.move.targetC, choice.move);</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                declareWinner(1); </p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function checkGameOver() {</p>
+
+<p class=MsoNormal>            let oqSoni = 0;</p>
+
+<p class=MsoNormal>            let qoraSoni = 0;</p>
+
+<p class=MsoNormal>            let oqYuraOladi = false;</p>
+
+<p class=MsoNormal>            let qoraYuraOladi = false;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            for (let r = 0; r &lt; 8; r++) {</p>
+
+<p class=MsoNormal>                for (let c = 0; c &lt; 8; c++) {</p>
+
+<p class=MsoNormal>                    const val = boardState[r][c];</p>
+
+<p class=MsoNormal>                    if (val === 1 || val === -1) {</p>
+
+<p class=MsoNormal>                        oqSoni++;</p>
+
+<p class=MsoNormal>                        if (getPieceNormalMoves(r, c).length
+&gt; 0 || getPieceCaptures(r, c).length &gt; 0) {</p>
+
+<p class=MsoNormal>                            oqYuraOladi = true;</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                    if (val === 2 || val === -2) {</p>
+
+<p class=MsoNormal>                        qoraSoni++;</p>
+
+<p class=MsoNormal>                        if (getPieceNormalMoves(r, c).length
+&gt; 0 || getPieceCaptures(r, c).length &gt; 0) {</p>
+
+<p class=MsoNormal>                            qoraYuraOladi = true;</p>
+
+<p class=MsoNormal>                        }</p>
+
+<p class=MsoNormal>                    }</p>
+
+<p class=MsoNormal>                }</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (oqSoni === 0 || !oqYuraOladi) {</p>
+
+<p class=MsoNormal>                declareWinner(2); </p>
+
+<p class=MsoNormal>            } else if (qoraSoni === 0 || !qoraYuraOladi) {</p>
+
+<p class=MsoNormal>                declareWinner(1); </p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function declareWinner(winner) {</p>
+
+<p class=MsoNormal>            isGameOver = true;</p>
+
+<p class=MsoNormal>            let winnerName = (winner === 1) ? p1Name :
+p2Name;</p>
+
+<p class=MsoNormal>            </p>
+
+<p class=MsoNormal>            if (winner === 1) p1Wins++;</p>
+
+<p class=MsoNormal>            else p2Wins++;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            document.getElementById('p1-wins').innerText =
+p1Wins;</p>
+
+<p class=MsoNormal>            document.getElementById('p2-wins').innerText =
+p2Wins;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            document.getElementById('status').innerText =
+`Ushbu partiyada ${winnerName} g'olib bo'ldi!`;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>            if (currentPartiya &lt; 3) {</p>
+
+<p class=MsoNormal>               
+document.getElementById('next-round-btn').classList.remove('hidden');</p>
+
+<p class=MsoNormal>            } else {</p>
+
+<p class=MsoNormal>                let finalWinner = &quot;&quot;;</p>
+
+<p class=MsoNormal>                if (p1Wins &gt; p2Wins) finalWinner = `O'yin
+tugadi! Umumiy g'olib: ${p1Name} &#127881;`;</p>
+
+<p class=MsoNormal>                else if (p2Wins &gt; p1Wins) finalWinner =
+`O'yin tugadi! Umumiy g'olib: ${p2Name} &#127881;`;</p>
+
+<p class=MsoNormal>                else finalWinner = &quot;O'yin tugadi! Durang!
+&#129309;&quot;;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>                document.getElementById('status').innerText
+= finalWinner;</p>
+
+<p class=MsoNormal>               
+document.getElementById('restart-btn').classList.remove('hidden');</p>
+
+<p class=MsoNormal>            }</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function startNextPartiya() {</p>
+
+<p class=MsoNormal>            currentPartiya++;</p>
+
+<p class=MsoNormal>           
+document.getElementById('current-partiya').innerText = currentPartiya;</p>
+
+<p class=MsoNormal>            initPartiya();</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>        function resetWholeGame() {</p>
+
+<p class=MsoNormal>           
+document.getElementById('restart-btn').classList.add('hidden');</p>
+
+<p class=MsoNormal>            document.getElementById('setup-container').classList.remove('hidden');</p>
+
+<p class=MsoNormal>           
+document.getElementById('game-container').classList.add('hidden');</p>
+
+<p class=MsoNormal>        }</p>
+
+<p class=MsoNormal>    &lt;/script&gt;</p>
+
+<p class=MsoNormal>&lt;/body&gt;</p>
+
+<p class=MsoNormal>&lt;/html&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
